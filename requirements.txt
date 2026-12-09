@@ -1,0 +1,15 @@
+# Core data processing
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0
+
+# VCF parsing and annotation
+cyvcf2>=0.30
+genebe>=0.0.15
+
+# AlphaGenome scoring (optional: can be installed in a separate virtual environment)
+alphagenome
+grpcio>=1.60
+
+# External system dependency (install via conda/apt, not pip):
+#   bcftools

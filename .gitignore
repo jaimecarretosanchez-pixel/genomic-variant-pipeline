@@ -1,0 +1,46 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.netrc
+config.json
+
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv_ag/
+venv/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# IDE, notebooks, and OS
+.vscode/
+.ipynb_checkpoints/
+AnalisisVCFs.ipynb
+*.ipynb
+.DS_Store
+Thumbs.db
+
+# Project-specific local directories and files
+.licenses/
+ArchivosVCFs/
+CSVs/
+Ficheros_Parquet/
+Ficheros
+ruff.toml
+
+# Genomic and tabular data extensions
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.csi
+*.tbi
+*.parquet
+*.csv
+*.tsv
+*.xlsx
