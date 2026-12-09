@@ -19,23 +19,6 @@ The repository contains two independent workflows:
    - Summarizes per-variant heterozygous (`1`) and homozygous alternative (`2`) carrier counts and sample lists.
    - Exports consolidated Parquet and CSV tables.
 
-## Repository Layout
-
-### Tracked Files
-- `AnalisisVCFs.py`: CLI pipeline for VCF filtering, GeneBe annotation, AlphaGenome scoring, and genotype merging.
-- `procesar_parquet.py`: CLI pipeline for merging coverage, annotation metadata, and haplotype Parquet files.
-- `config.example.json`: Template configuration file with generic placeholder paths, coordinates, and transcripts.
-- `.env.example`: Template environment file for API credentials.
-- `requirements.txt`: Python package dependencies.
-- `.gitignore`: Excludes credentials, local configuration, virtual environments, notebooks, and all genomic/tabular data files.
-- `README.md`: Project documentation.
-
-### Ignored Local Files (Not Committed to Git)
-- `.env`, `.netrc`: Local API keys and credentials.
-- `config.json`: Local study-specific paths, genomic intervals, target transcripts, and cohort column names.
-- `ArchivosVCFs/`, `CSVs/`, `Ficheros_Parquet/`: Input, intermediate, and output genomic/tabular datasets.
-- `.venv/`, `.venv_ag/`, `.vscode/`, `*.ipynb`, `ruff.toml`: Local environments, IDE settings, and exploratory notebooks.
-
 ## Requirements
 
 - **Python**: 3.12 or higher
@@ -145,11 +128,3 @@ Optional overrides:
 python3 procesar_parquet.py --config config.json --input-dir Ficheros_Parquet --extra-col "Cohort AF"
 ```
 
-## Data Privacy & Git Hygiene
-
-- **Never commit** `.env`, `.netrc`, `config.json`, VCFs, CSVs, or Parquet files containing patient identifiers, sample IDs, or unpublished cohort frequencies.
-- Before pushing to a remote repository, verify tracked files with:
-
-  ```bash
-  git status --ignored -s
-  ```
